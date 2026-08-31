@@ -40,6 +40,10 @@ test("codex installs skills directly into the Codex skills directory", async () 
       await readInstalled(path.join(".codex", "skills", "arming-thought", "SKILL.md"), context),
       /name:\s*arming-thought/
     );
+    assert.match(
+      await readInstalled(path.join(".codex", "skills", "qiushi", "SKILL.md"), context),
+      /name:\s*qiushi/
+    );
   });
 });
 
